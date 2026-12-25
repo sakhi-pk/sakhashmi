@@ -1,0 +1,93 @@
+---
+layout: default
+title: SAK Hashmi · Building the future, together
+description: SAK Hashmi helps young people and professionals learn AI, build products and turn skills into income. Join the Q1 2027 90-Day Run or partner in the 50 Ventures Initiative.
+---
+<section class="hero">
+  <div class="wrap hero-in">
+    <div>
+      <p class="kicker">SAKHASHMI · AI · Learning · Ventures · Human potential</p>
+      <h1>Learn AI. Build together. <em>Turn skills into income.</em></h1>
+      <p class="lede">I'm SAK Hashmi, a trainer, coach and builder from Karachi. I help young people and professionals learn AI, ship real products and grow businesses. In 2027 we build it in public, together.</p>
+      <div class="actions">
+        <a class="btn gold" href="{{ '/join.html?interest=run&src=home' | relative_url }}">Join the Q1 90-Day Run</a>
+        <a class="btn light" href="{{ '/ventures.html' | relative_url }}">Partner in a venture</a>
+      </div>
+    </div>
+    <figure class="portrait">
+      <img src="{{ '/assets/img/sak-hashmi.webp' | relative_url }}" alt="SAK Hashmi" width="640" height="640">
+      <figcaption><b>SAK Hashmi</b>Online since 2000 · Karachi</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Who I am, why I do this, and what we're building</h2>
+    <div class="grid3 www">
+      <div class="card">
+        <h3><span class="tag">Who</span>A teacher who still builds</h3>
+        <p>I hold a Masters in Computer Science. I've been online since 2000 and building software since Java's Sun era. I teach Python, AI and full-stack development, and I coach freelancers and founders.</p>
+        <a class="more" href="{{ '/about.html' | relative_url }}">Read my journey</a>
+      </div>
+      <div class="card">
+        <h3><span class="tag">Why</span>Skills alone don't change lives</h3>
+        <p>Execution does. Most people collect courses and certificates. Few turn them into a product, a client or a business. I want to close that gap, for as many people as I can.</p>
+        <a class="more" href="{{ '/blog/why-a-90-day-run.html' | relative_url }}">Why I started the 90-Day Run</a>
+      </div>
+      <div class="card">
+        <h3><span class="tag">What</span>A network that builds</h3>
+        <p>The 90-Day Run gives you 90 days of structure and people. The 50 Ventures Initiative turns the best ideas into real businesses. The blog shares every lesson in public.</p>
+        <a class="more" href="{{ '/ventures.html' | relative_url }}">See the ventures</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band navy">
+  <div class="wrap">
+    <p class="kicker">Q1 2027 · 1 January to 31 March · In Sha Allah</p>
+    <h2>The 90-Day Run: Connect, Understand, Build, Deliver</h2>
+    <p class="intro">A professional network for professionals, entrepreneurs, founders, freelancers and businesses. We meet, share insights, find opportunities and build together for 90 days.</p>
+    <div class="phases">
+      <div class="phase"><div class="bar" style="width:23%"></div><h3>Connect</h3><p class="days">Days 1 to 21 · 1 to 21 Jan</p><p>Meet the network. Pick your one goal.</p></div>
+      <div class="phase"><div class="bar" style="width:47%"></div><h3>Understand</h3><p class="days">Days 22 to 42 · 22 Jan to 11 Feb</p><p>Learn the skills and tools your goal needs.</p></div>
+      <div class="phase"><div class="bar" style="width:78%"></div><h3>Build</h3><p class="days">Days 43 to 70 · 12 Feb to 11 Mar</p><p>Build your product, profile or offer.</p></div>
+      <div class="phase"><div class="bar" style="width:100%;background:var(--navy)"></div><h3>Deliver</h3><p class="days">Days 71 to 90 · 12 to 31 Mar</p><p>Launch it, show it, and get results.</p></div>
+    </div>
+    <p style="margin-top:28px"><a class="btn gold" href="{{ '/90-day-run.html' | relative_url }}">See how the Run works</a></p>
+  </div>
+</section>
+
+<section class="band white">
+  <div class="wrap">
+    <h2>Start where you are</h2>
+    <div class="grid3">
+      <div class="card">
+        <h3><span class="tag">Free</span>Find your niche</h3>
+        <p>Take StrengthMap, my free niche assessment. It shows where your strengths fit best on LinkedIn.</p>
+        <a class="more" href="{{ site.strengthmap }}?src=website">Take StrengthMap</a>
+      </div>
+      <div class="card">
+        <h3><span class="tag">Q1 2027</span>Join the 90-Day Run</h3>
+        <p>Ninety days of structure, people and accountability. PKR 6,000 for the full run.</p>
+        <a class="more" href="{{ '/join.html?interest=run&src=home' | relative_url }}">Apply for a place</a>
+      </div>
+      <div class="card">
+        <h3><span class="tag">Partners</span>Build a venture with me</h3>
+        <p>Bring skills, an audience, a client or capital. Let's see if one of the 50 ventures fits you.</p>
+        <a class="more" href="{{ '/join.html?interest=partner&src=home' | relative_url }}">Start a partner conversation</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Latest from the blog</h2>
+    <div class="posts">
+      {% for post in site.posts limit:3 %}{% include post-card.html post=post %}{% endfor %}
+    </div>
+    <p style="margin-top:24px"><a class="btn" href="{{ '/blog.html' | relative_url }}">All posts</a></p>
+  </div>
+</section>

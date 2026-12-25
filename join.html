@@ -1,0 +1,52 @@
+---
+layout: default
+title: Join or partner with SAK Hashmi
+description: Apply for the Q1 2027 90-Day Run, start a partner conversation for the 50 Ventures Initiative, or say hello to SAK Hashmi.
+---
+<section class="band">
+  <div class="wrap form-wrap">
+    <div>
+      <p class="kicker">Join · Partner · Say hello</p>
+      <h1>Let's start with one step</h1>
+      <p class="intro">Tell me who you are and what you want. I read every message myself and reply on WhatsApp.</p>
+      <ol class="steps">
+        <li><div><b>Fill in the form</b>Two minutes. Only name and WhatsApp are required.</div></li>
+        <li><div><b>Message me on WhatsApp</b>The next screen opens a ready message for you.</div></li>
+        <li><div><b>I reply with your next step</b>For the 90-Day Run, that's the payment details.</div></li>
+      </ol>
+    </div>
+
+    <div>
+      <form class="join" id="join-form" novalidate>
+        <fieldset>
+          <legend>I'm here to</legend>
+          <div class="opts">
+            <label class="opt"><input type="radio" name="interest" id="i-run" value="run" checked> Join the Q1 90-Day Run</label>
+            <label class="opt"><input type="radio" name="interest" id="i-partner" value="partner"> Partner in a venture</label>
+            <label class="opt"><input type="radio" name="interest" id="i-learn" value="learn"> Learn a skill or take a class</label>
+            <label class="opt"><input type="radio" name="interest" id="i-project" value="project"> Get a software or AI project built</label>
+            <label class="opt"><input type="radio" name="interest" id="i-hello" value="hello"> Just say hello</label>
+          </div>
+        </fieldset>
+        <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required maxlength="80"></div>
+        <div class="field"><label for="f-whatsapp">WhatsApp number</label><input id="f-whatsapp" name="whatsapp" type="tel" autocomplete="tel" inputmode="tel" placeholder="+92 3xx xxxxxxx" required maxlength="30"><small>With country code, so I can reply.</small></div>
+        <div class="field"><label for="f-email">Email <small>(optional)</small></label><input id="f-email" name="email" type="email" autocomplete="email" maxlength="120"></div>
+        <div class="field"><label for="f-linkedin">LinkedIn profile <small>(optional)</small></label><input id="f-linkedin" name="linkedin" type="url" placeholder="https://www.linkedin.com/in/your-name" maxlength="200"></div>
+        <div class="field"><label for="f-message" id="msg-label">Your goal for the 90 days</label><textarea id="f-message" name="message" maxlength="1000"></textarea></div>
+        <div class="hp" aria-hidden="true"><label for="f-website">Website</label><input id="f-website" name="website" tabindex="-1" autocomplete="off"></div>
+        <p class="err" id="form-err" role="alert"></p>
+        <button class="btn navy" type="submit" id="f-submit">Send</button>
+        <p class="note">I use your details only to reply to you about this request.</p>
+      </form>
+
+      <div class="done" id="form-done" hidden tabindex="-1">
+        <h2 id="done-title">Thank you</h2>
+        <p id="done-text">One last step. Send me the ready message on WhatsApp.</p>
+        <p><a class="btn gold" id="done-wa" href="https://wa.me/{{ site.whatsapp }}">Open WhatsApp</a></p>
+        <p class="note">WhatsApp didn't open? Message +92 313 2246946.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<script>window.SAK_SITE={whatsapp:"{{ site.whatsapp }}"};</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>

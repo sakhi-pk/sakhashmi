@@ -1,0 +1,16 @@
+---
+layout: default
+title: Blog
+description: SAK Hashmi's blog on AI, learning, freelancing, building ventures and the 90-Day Run. Short, practical posts.
+---
+<section class="band">
+  <div class="wrap">
+    <p class="kicker">Blog</p>
+    <h1>Lessons from building in public</h1>
+    <p class="intro">Short, practical posts on AI, skills, freelancing and ventures. New posts every week during the 90-Day Run.</p>
+    <div class="posts">
+      {% for post in site.posts %}{% include post-card.html post=post %}{% endfor %}
+    </div>
+    <p class="note" style="margin-top:24px">Follow the <a href="{{ '/feed.xml' | relative_url }}">RSS feed</a>, or follow me on <a href="{{ site.linkedin }}">LinkedIn</a>.</p>
+  </div>
+</section>

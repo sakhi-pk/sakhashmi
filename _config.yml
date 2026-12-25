@@ -1,0 +1,33 @@
+title: SAKHASHMI
+tagline: Building the future, together.
+description: >-
+  SAK Hashmi helps young people and professionals learn AI, build products
+  and turn skills into income. Home of the Q1 2027 90-Day Run and the
+  50 Ventures Initiative.
+author: SAK Hashmi
+url: "https://sakhi-pk.github.io"
+baseurl: "/sakhashmi"
+lang: en
+timezone: Asia/Karachi
+permalink: /blog/:title.html
+markdown: kramdown
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+feed:
+  path: feed.xml
+social:
+  name: SAK Hashmi
+  links:
+    - https://www.linkedin.com/in/sakcoaching/
+# Contact links shown on the site
+whatsapp: "923132246946"
+email: ahmed.kabirhashmi@gmail.com
+linkedin: https://www.linkedin.com/in/sakcoaching/
+strengthmap: https://sakhi-pk.github.io/Niche-selcetion-4-Linkedin/
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - preview
