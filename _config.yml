@@ -20,11 +20,11 @@ feed:
 social:
   name: SAK Hashmi
   links:
-    - https://www.linkedin.com/in/sakcoaching/
+    - https://www.linkedin.com/in/sakhashmi/
 # Contact links shown on the site
 whatsapp: "923132246946"
 email: ahmed.kabirhashmi@gmail.com
-linkedin: https://www.linkedin.com/in/sakcoaching/
+linkedin: https://www.linkedin.com/in/sakhashmi/
 strengthmap: https://sakhi-pk.github.io/Niche-selcetion-4-Linkedin/
 exclude:
   - README.md
