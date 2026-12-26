@@ -171,3 +171,18 @@ fieldset{border:0;margin:0;padding:0;display:grid;gap:8px}
 .mark{flex:none}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 form.join[hidden]{display:none}
+/* ribbon, audience chips, groups */
+.ribbon{background:var(--gold);color:var(--navy);font:600 14px Inter;text-align:center;padding:9px 0}
+.hero .who{list-style:none;padding:0;margin:20px 0 4px;display:flex;flex-wrap:wrap;gap:8px}
+.hero .who li{padding:7px 14px;border-radius:999px;border:1px solid #3a4a63;color:var(--ivory);font:600 14px Inter;background:#18263a}
+.hero .sub{font-size:14px;color:#9AA3B2;margin-top:18px}
+.groups .card.group{display:flex;flex-direction:column;gap:6px}
+.groups .group .tag{font:600 13px Inter;color:var(--teal);margin:0}
+.groups .group h3{font-size:26px;margin:0}
+.groups .group .big{font:800 34px Manrope;color:var(--navy);margin:8px 0 2px}
+.groups .group .big small{font:500 15px Inter;color:var(--slate)}
+.groups .group .btn{margin-top:10px;align-self:flex-start}
+.groups .group.core{border:2px solid var(--gold)}
+.ticks{list-style:none;padding:0;margin:8px 0}
+.ticks li{padding-left:28px;position:relative;margin:6px 0}
+.ticks li::before{content:"";position:absolute;left:4px;top:7px;width:12px;height:7px;border-left:3px solid var(--teal);border-bottom:3px solid var(--teal);transform:rotate(-45deg)}
