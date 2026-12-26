@@ -187,3 +187,9 @@ form.join[hidden]{display:none}
 .ticks{list-style:none;padding:0;margin:8px 0}
 .ticks li{padding-left:28px;position:relative;margin:6px 0}
 .ticks li::before{content:"";position:absolute;left:4px;top:7px;width:12px;height:7px;border-left:3px solid var(--teal);border-bottom:3px solid var(--teal);transform:rotate(-45deg)}
+/* online since 2000 badges: plain text, generic icons, no brand logos */
+.since{margin-top:18px}
+.since-label{display:block;font:600 13px Inter;color:var(--gold);margin-bottom:8px}
+.since ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.since li{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:10px;background:#18263a;border:1px solid #2a3a52;color:#D8DCE3;font:500 13px Inter}
+.since svg{width:16px;height:16px;fill:none;stroke:var(--teal);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
