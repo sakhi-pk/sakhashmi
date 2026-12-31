@@ -100,3 +100,28 @@
     });
   }
 }
+
+// 2026 recap: auto-sliding, pausable
+(function () {
+  var track = document.querySelector('.recap-track');
+  if (!track) return;
+  var play = document.querySelector('[data-recap="play"]');
+  var playing = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var holding = false;
+  function step(dir) {
+    var card = track.children[0].getBoundingClientRect().width + 18;
+    var max = track.scrollWidth - track.clientWidth;
+    var to = track.scrollLeft + dir * card;
+    if (dir > 0 && track.scrollLeft >= max - 4) to = 0;
+    if (dir < 0 && track.scrollLeft <= 4) to = max;
+    track.scrollTo({ left: to, behavior: 'smooth' });
+  }
+  function label() { play.textContent = playing ? 'Pause' : 'Play'; }
+  play.addEventListener('click', function () { playing = !playing; label(); });
+  document.querySelector('[data-recap="prev"]').addEventListener('click', function () { step(-1); });
+  document.querySelector('[data-recap="next"]').addEventListener('click', function () { step(1); });
+  ['mouseenter', 'touchstart', 'focus'].forEach(function (e) { track.addEventListener(e, function () { holding = true; }, { passive: true }); });
+  ['mouseleave', 'touchend', 'blur'].forEach(function (e) { track.addEventListener(e, function () { holding = false; }, { passive: true }); });
+  label();
+  setInterval(function () { if (playing && !holding && !document.hidden) step(1); }, 3500);
+})();

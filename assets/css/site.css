@@ -193,3 +193,11 @@ form.join[hidden]{display:none}
 .since ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
 .since li{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:10px;background:#18263a;border:1px solid #2a3a52;color:#D8DCE3;font:500 13px Inter}
 .since svg{width:16px;height:16px;fill:none;stroke:var(--teal);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+/* 2026 recap slider */
+.recap-track{display:flex;gap:18px;list-style:none;margin:28px 0 0;padding:4px 0 14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin}
+.recap-track li{flex:0 0 calc((100% - 36px)/3);scroll-snap-align:start}
+.recap-track img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line)}
+.recap-nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+@media(max-width:900px){.recap-track li{flex-basis:calc((100% - 18px)/2)}}
+@media(max-width:600px){.recap-track li{flex-basis:86%}}
